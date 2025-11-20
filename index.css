@@ -1,0 +1,8 @@
+body {
+  background: radial-gradient(circle, #FF6B6B, #FFD93D, #4ECDC4);
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+#one{
+     text-decoration: underline;
+}
